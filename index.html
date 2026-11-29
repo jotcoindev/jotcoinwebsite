@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#140e0b">
+  <meta name="description" content="Jotcoin (JOT) — Digital Bronze for the Quantum Age. Scrypt Proof of Work, AuxPoW merged mining and ML-DSA-44 signatures. Every ι counts.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jotcoin (JOT) — Digital Bronze">
+  <meta property="og:description" content="Digital Bronze for the Quantum Age. Every ι counts.">
+  <meta property="og:image" content="assets/jotcoin-logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <title>Jotcoin (JOT) — Digital Bronze for the Quantum Age</title>
+  <style>
+    :root{color-scheme:dark;--bg:#140e0b;--panel:#211712;--panel2:#2b1d16;--line:#573b2c;--copper:#d99a68;--bright:#f8cc9d;--cream:#fff2df;--muted:#bca89a;--sub:#8e786c;--max:1100px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--cream);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid #ffcc93;outline-offset:4px}svg{display:block}::selection{background:#a9663f;color:#fff} .wrap{width:min(calc(100% - 44px),var(--max));margin:auto}
+    body:before{content:"";position:absolute;inset:0 0 auto;height:850px;z-index:-1;background:radial-gradient(ellipse 52% 55% at 75% 30%,rgba(142,71,36,.24),transparent 80%),radial-gradient(ellipse 50% 40% at 15% 5%,rgba(98,49,32,.16),transparent 85%);pointer-events:none}
+    .header{position:sticky;top:0;z-index:10;background:rgba(20,14,11,.9);backdrop-filter:blur(18px);border-bottom:1px solid rgba(217,154,104,.14)}.header-in{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:850;letter-spacing:-.7px}.brand img{width:41px;height:41px;object-fit:contain}.brand small{font-size:11px;font-weight:750;color:var(--copper);letter-spacing:2px;margin-left:5px}.nav{display:flex;align-items:center;gap:29px;font-size:13px;font-weight:650;color:var(--muted)}.nav a:hover,.textlink:hover{color:var(--bright)}.nav .nav-download{border:1px solid #ba805b;border-radius:9px;padding:10px 15px;color:var(--cream)}
+    .hero{min-height:624px;display:grid;grid-template-columns:1.16fr .84fr;align-items:center;gap:30px;padding:85px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:2.4px;font-size:11px;font-weight:800;color:var(--copper)}.eyebrow:before{content:"";width:22px;height:1px;background:var(--copper)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(54px,7vw,91px);line-height:.98;letter-spacing:-5px;margin:26px 0 22px;font-weight:850}h1 span{display:block;color:var(--copper)}.lead{font-size:18px;line-height:1.75;color:#cbb9aa;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border:1px solid #73513b;border-radius:10px;font-size:14px;font-weight:760;transition:background .15s,transform .15s,border-color .15s;white-space:nowrap}.btn:hover{transform:translateY(-2px);border-color:#e4b080}.btn-primary{background:linear-gradient(135deg,#e8b183,#c77f52);color:#1b100b;border-color:#e8b183}.btn-primary:hover{background:#efba90}.btn-muted{background:rgba(255,255,255,.025)}.btn svg{width:18px;height:18px}.micro{font-size:12px;color:var(--sub);margin-top:21px}.hero-art{display:grid;place-items:center;min-height:420px}.hero-art img{position:relative;display:block;width:min(100%,465px);height:auto}
+    
+    section.content{padding:70px 0 0}.sectionhead{max-width:710px;margin:0 0 30px}.sectionhead h2{font-size:clamp(32px,4vw,47px);letter-spacing:-1.8px;line-height:1.16;margin:14px 0}.sectionhead p{color:var(--muted);font-size:16px;line-height:1.75}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.downloadcard,.info{background:linear-gradient(145deg,rgba(49,31,23,.9),rgba(30,21,17,.95));border:1px solid rgba(217,154,104,.19);border-radius:16px;padding:26px}.feature-icon{color:var(--copper);width:41px;height:41px;display:grid;place-items:center;background:rgba(217,154,104,.11);border-radius:12px;margin-bottom:22px}.feature-icon svg{width:23px;height:23px}.feature h3{font-size:17px;margin:0 0 9px}.feature p{font-size:14px;color:var(--muted);line-height:1.75;margin:0}
+    .meaning{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:80px 0 0}.quote-icon{font-family:Georgia,serif;color:#f0bb8f;font-size:185px;line-height:1;text-align:center;background:radial-gradient(ellipse at center,#563322 0%,#231710 60%,transparent 70%);text-shadow:0 12px 20px #0007}.meaning p{color:var(--muted);line-height:1.8}.meaning strong{color:var(--cream)}
+    .downloads{background:linear-gradient(180deg,rgba(70,42,27,.15),transparent 87%);margin-top:78px;border-top:1px solid rgba(217,154,104,.12)}.downloads.content{padding-top:75px}.downloadgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.downloadcard{display:flex;flex-direction:column;min-height:267px;transition:border-color .15s,transform .15s}.downloadcard:hover{border-color:#bb815b;transform:translateY(-2px)}.osicon{width:50px;height:50px;border-radius:13px;background:#3a261c;display:grid;place-items:center;color:#e3b18a;margin-bottom:18px}.osicon svg{width:28px;height:28px}.downloadcard h3{font-size:21px;letter-spacing:-.5px;margin:0 0 1px}.downloadcard .osdetail{font-size:12px;color:var(--muted);margin-bottom:20px}.downloadcard .action{margin-top:auto;display:flex;align-items:center;justify-content:space-between;color:var(--bright);font-size:14px;font-weight:800;border-top:1px solid rgba(217,154,104,.15);padding-top:16px}.downloadcard .action svg{height:19px;width:19px}.releasefoot{margin-top:18px;display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.releasefoot a{text-decoration:underline;text-underline-offset:3px;color:var(--bright)}
+    .specgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.info{padding:26px}.info h3{font-size:18px;margin-bottom:18px}.info dl{margin:0;display:grid;gap:0}.info dl div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-bottom:1px solid rgba(217,154,104,.13);padding:11px 0;font-size:13px}.info dl div:last-child{border-bottom:0}.info dt{color:var(--muted)}.info dd{font-weight:750;margin:0;text-align:right}.community{margin:100px 0 88px;padding:39px 42px;border-radius:18px;border:1px solid #805338;background:radial-gradient(ellipse 70% 150% at 100% 0%,rgba(170,91,44,.19),transparent 80%),#261810;display:flex;align-items:center;justify-content:space-between;gap:24px}.community h2{font-size:29px;letter-spacing:-1px;margin:0 0 7px}.community p{color:var(--muted);font-size:14px;margin:0;max-width:530px}.socials{display:flex;gap:9px;flex-wrap:wrap}.socials .btn{font-size:13px;padding:12px 14px}footer{border-top:1px solid rgba(217,154,104,.14);padding:30px 0 38px}.footerin{display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--sub);font-size:12px}.footnav{display:flex;gap:20px}.footnav a:hover{color:var(--bright)}
+    @media(max-width:850px){.hero{grid-template-columns:1fr 330px;gap:8px;min-height:530px;padding:75px 0}.hero-art{min-height:300px}h1{letter-spacing:-3px}.nav{gap:15px}.feature,.downloadcard{padding:20px}}
+    @media(max-width:670px){.wrap{width:min(calc(100% - 34px),var(--max))}.header-in{height:66px}.brand{font-size:18px}.brand img{width:36px;height:36px}.nav a:not(.nav-download){display:none}.nav .nav-download{font-size:12px;padding:9px 12px}.hero{padding:48px 0 56px;display:flex;flex-direction:column-reverse;align-items:stretch;gap:18px;min-height:0}.hero-art{min-height:0}.hero-art img{width:min(68vw,300px)}.hero-copy{text-align:left}.eyebrow{font-size:10px}.hero h1{font-size:clamp(50px,13vw,78px);margin:18px 0}.lead{font-size:16px}.hero-actions{margin-top:24px}.btn{padding:12px 15px;font-size:13px}.featuregrid,.downloadgrid,.specgrid{grid-template-columns:1fr}.feature{padding:22px}.feature-icon{margin-bottom:12px}.featuregrid{gap:12px}section.content{padding-top:62px}.meaning{grid-template-columns:1fr;gap:5px;padding-top:55px}.quote-icon{font-size:135px}.meaning .sectionhead{margin:0}.downloads{margin-top:70px}.downloads.content{padding-top:55px}.downloadcard{min-height:215px}.community{margin:70px 0 60px;padding:27px 22px;display:block}.community h2{font-size:25px}.socials{margin-top:20px}.footerin{flex-direction:column;align-items:flex-start}.footnav{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.downloadcard{transition:none}}
+
+    /* V7: the transparent coin is a plain image, with NO hero/container background. */
+    body{background:#140e0b}
+    body:before{display:none}
+    .hero{background:none}
+    .hero-art{background:none;border:0;box-shadow:none;filter:none}
+    .hero-art img{background:none;border:0;border-radius:0;clip-path:none;filter:none;box-shadow:none;transform:none}
+    .brand img{background:none;border:0;border-radius:0;clip-path:none;filter:none}
+
+    /* V11 — sparse, long glowing copper circuit traces following the cursor. */
+    #circuit-cursor{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;display:block}
+    body>main{position:relative;z-index:1}
+    body>footer{position:relative;z-index:1}
+    @media (hover:none),(prefers-reduced-motion:reduce){#circuit-cursor{display:none}}
+  </style>
+</head>
+<body>
+  <canvas id="circuit-cursor" aria-hidden="true"></canvas>
+  <header class="header"><div class="wrap header-in">
+    <a class="brand" href="#home" aria-label="Jotcoin home"><img src="assets/jotcoin-logo.png" width="41" height="41" alt=""><span>JOTCOIN <small>JOT</small></span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#specs">Specifications</a><a href="#community">Community</a><a class="nav-download" href="#downloads">Download wallet ↓</a></nav>
+  </div></header>
+  <main id="home">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Open source · Proof of Work · JOT</div>
+        <h1>Digital<br><span>Bronze.</span></h1>
+        <p class="lead">Digital bronze for the quantum age. Built on Scrypt Proof of Work, AuxPoW merged mining and post-quantum ML-DSA-44 signatures.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#downloads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>Download Jotcoin Core</a><a class="btn btn-muted" href="https://github.com/jotcoindev/jotcoin" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a></div>
+        <p class="micro">Bitcoin is digital gold. Litecoin is digital silver. Jotcoin is digital bronze.</p>
+      </div>
+      <div class="hero-art"><img src="assets/jotcoin-logo.png" width="465" height="465" alt="Jotcoin bronze coin bearing the ι symbol" fetchpriority="high"></div>
+    </div>
+    <section class="content wrap" id="about">
+      <div class="sectionhead"><div class="eyebrow">About Jotcoin</div><h2>A new metal in the digital world.</h2><p>Jotcoin (JOT) is an open-source, decentralized cryptocurrency. Inspired by Bitcoin's gold and Litecoin's silver, it introduces digital bronze as its own identity.</p></div>
+      <div class="featuregrid">
+        <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 6v6c0 5 3.5 8.5 9 10 5.5-1.5 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Proof of Work</h3><p>Scrypt consensus with transparent rules and independent mining participation.</p></article>
+        <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><path d="m11 7 3 3m-4 4 3 3M7 11v6h6"/></svg></div><h3>Merged mining</h3><p>AuxPoW support for compatible Scrypt mining infrastructure and pool operators.</p></article>
+        <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></div><h3>Post-quantum by design</h3><p>ML-DSA-44 digital signatures built into Jotcoin's transaction-signing architecture.</p></article>
+      </div>
+      <div class="meaning"><div class="quote-icon" aria-hidden="true">ι</div><div class="sectionhead"><div class="eyebrow">The meaning of ι</div><h2>Every ι counts.</h2><p>Jotcoin's currency symbol is the lowercase Greek letter <strong>iota (ι)</strong>, associated with something very small. The expression “not one iota” means “not even the smallest amount.”</p><p><strong>No amount is too small to matter.</strong> Every fraction matters. Every contribution matters.</p></div></div>
+    </section>
+    <section class="content downloads" id="downloads"><div class="wrap">
+      <div class="sectionhead"><div class="eyebrow">Jotcoin Core v1.0.0</div><h2>Your wallet. Your node.</h2><p>Get the official Jotcoin Core release for your operating system. Downloads link directly to the project's GitHub release assets.</p></div>
+      <div class="downloadgrid">
+        <a class="downloadcard" href="https://github.com/jotcoindev/jotcoin/releases/download/v1.0.0/jotcoin-1.0.0-windows-x86_64.zip"><div class="osicon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 4.5 11 3v8H2V4.5Zm10-1.7L22 1v10H12V2.8ZM2 12h9v9l-9-1.5V12Zm10 0h10v11l-10-1.7V12Z"/></svg></div><h3>Windows</h3><div class="osdetail">x86_64 · ZIP · 40.5 MB</div><div class="action"><span>Download for Windows</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg></div></a>
+        <a class="downloadcard" href="https://github.com/jotcoindev/jotcoin/releases/download/v1.0.0/jotcoin-1.0.0-linux-x86_64.tar.gz"><div class="osicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 4 3-4 3m7 0h4"/></svg></div><h3>Linux</h3><div class="osdetail">x86_64 · TAR.GZ · 41.4 MB</div><div class="action"><span>Download for Linux</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg></div></a>
+        <a class="downloadcard" href="https://github.com/jotcoindev/jotcoin/releases/download/v1.0.0/jotcoin-1.0.0-macos-arm64.tar.gz"><div class="osicon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 12.5c0-2 1.65-3.1 1.73-3.15-.95-1.4-2.42-1.58-2.94-1.6-1.25-.13-2.45.77-3.08.77-.65 0-1.65-.77-2.71-.75-1.4.02-2.69.8-3.4 2.03-1.46 2.53-.38 6.28 1.05 8.32.72 1 1.48 2.12 2.52 2.08 1.01-.04 1.4-.66 2.63-.66 1.24 0 1.59.66 2.7.63 1.1-.02 1.8-1 2.5-2.03a8.3 8.3 0 0 0 1.12-2.33c-2.53-.96-2.12-3.24-2.12-3.34ZM14.9 6.47c.6-.73 1.01-1.74.9-2.75-.87.04-1.94.58-2.56 1.32-.55.64-1.05 1.68-.91 2.65.97.07 1.96-.49 2.57-1.22Z"/></svg></div><h3>macOS</h3><div class="osdetail">Apple Silicon · ARM64 · TAR.GZ · 33.1 MB</div><div class="action"><span>Download for macOS</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg></div></a>
+      </div>
+      <div class="releasefoot"><span>Official release · November 29, 2026</span><a href="https://github.com/jotcoindev/jotcoin/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">View release notes ↗</a><a href="https://github.com/jotcoindev/jotcoin/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256 checksums ↗</a></div>
+    </div></section>
+    <section class="content wrap" id="specs"><div class="sectionhead"><div class="eyebrow">The essentials</div><h2>Built with clear rules.</h2><p>Core network and emission parameters published for Jotcoin.</p></div>
+      <div class="specgrid"><div class="info"><h3>Network</h3><dl><div><dt>Consensus</dt><dd>Scrypt PoW + AuxPoW</dd></div><div><dt>AuxPoW chain ID</dt><dd>17230 (0x434E)</dd></div><div><dt>Block target</dt><dd>37.5 seconds</dd></div><div><dt>Difficulty retarget</dt><dd>8,064 blocks</dd></div><div><dt>Coinbase maturity</dt><dd>400 blocks</dd></div><div><dt>Address prefix</dt><dd>jot1</dd></div><div><dt>P2P / RPC ports</dt><dd>33600 / 33601</dd></div></dl></div>
+      <div class="info"><h3>Emission</h3><dl><div><dt>Initial block reward</dt><dd>0.99 JOT</dd></div><div><dt>Reward reduction</dt><dd>0.09 JOT</dd></div><div><dt>Reduction interval</dt><dd>840,960 blocks</dd></div><div><dt>Permanent tail emission</dt><dd>0.01 JOT / block</dd></div><div><dt>Maximum supply</dt><dd>No fixed maximum</dd></div><div><dt>Smallest unit</dt><dd>Jotoshi (jsh)</dd></div><div><dt>Divisibility</dt><dd>100,000,000 jsh / JOT</dd></div></dl></div></div>
+    </section>
+    <div class="wrap" id="community"><div class="community"><div><h2>Build the bronze age with us.</h2><p>Join miners, node operators and developers. Explore the source, read the announcement or meet the community.</p></div><div class="socials"><a class="btn btn-primary" href="https://discord.gg/2uYNcuB5pH" target="_blank" rel="noopener noreferrer">Discord ↗</a><a class="btn btn-muted" href="https://bitcointalk.org/index.php?topic=5601245.msg67393797#msg67393797" target="_blank" rel="noopener noreferrer">Bitcointalk ↗</a><a class="btn btn-muted" href="https://github.com/jotcoindev/jotcoin" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div>
+  </main>
+  <footer><div class="wrap footerin"><span>© 2026 Jotcoin. Open source. Every ι counts.</span><div class="footnav"><a href="#home">Back to top ↑</a><a href="https://github.com/jotcoindev/jotcoin">Source code</a><a href="https://github.com/jotcoindev/jotcoin/blob/main/LICENSE">MIT License</a></div></div></footer>
+
+  <script>
+  (() => {
+    'use strict';
+    const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (!fine.matches || reduced.matches) return;
+
+    const canvas = document.getElementById('circuit-cursor');
+    const ctx = canvas?.getContext('2d', {alpha: true});
+    if (!ctx) return;
+
+    const TAU = Math.PI * 2;
+    const directions = [[1,0],[1,1],[0,1],[-1,1],[-1,0],[-1,-1],[0,-1],[1,-1]];
+    const rand = (min,max) => min + Math.random()*(max-min);
+    const pick = arr => arr[Math.floor(Math.random()*arr.length)];
+    const clamp = (n,min,max) => Math.max(min, Math.min(max,n));
+    let w=0,h=0,dpr=1,raf=0,previous={x:-999,y:-999,t:-999};
+    const circuits=[];
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      canvas.width = Math.round(w*dpr);
+      canvas.height = Math.round(h*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+
+    // Routes have long sections separated by occasional 45-degree bends.
+    // Avoid the symmetric 'hairball' by choosing a single dominant outbound direction.
+    function makeRoute(x,y, heading, distanceScale=1) {
+      const points=[[x,y]];
+      let px=x, py=y, dir=heading;
+      const count = 3 + Math.floor(Math.random()*3);
+      for(let step=0; step<count; step++) {
+        if(step>0) {
+          const turn=pick([0,0,0,0,1,-1,1,-1,2,-2]);
+          dir=(dir+turn+8)%8;
+        }
+        const length=rand(step===0?125:105, step===0?245:235)*distanceScale;
+        const vec=directions[dir];
+        const norm=(vec[0]&&vec[1])?Math.SQRT1_2:1;
+        px+=vec[0]*norm*length;
+        py+=vec[1]*norm*length;
+        points.push([px,py]);
+      }
+      return points;
+    }
+    function lengthOf(points) {
+      let total=0;const segments=[];
+      for(let i=1;i<points.length;i++) {
+        const a=points[i-1],b=points[i];
+        const dist=Math.hypot(b[0]-a[0],b[1]-a[1]);
+        segments.push(dist);total+=dist;
+      }
+      return {total,segments};
+    }
+    function newTrace(points,now,parent=false) {
+      const measured=lengthOf(points);
+      circuits.push({points,...measured,born:now, grow:rand(867,1300),
+        duration:rand(3550,4550), intensity:parent?0.65:rand(.8,1),
+        speed:rand(.85,1.08)});
+      if(circuits.length>12) circuits.splice(0,circuits.length-12);
+    }
+    function spawn(x,y,now) {
+      // One principal route; a secondary offshoot only rarely.
+      const direction=Math.floor(Math.random()*8);
+      const ox=rand(-24,24),oy=rand(-24,24);
+      const main=makeRoute(x+ox,y+oy,direction);
+      newTrace(main,now);
+      if(Math.random()<.22) {
+        const branchAt=Math.random()<.5?1:2;
+        const anchor=main[branchAt];
+        const branchHeading=(direction+pick([-2,-1,1,2])+8)%8;
+        newTrace(makeRoute(anchor[0],anchor[1],branchHeading,.62),now+rand(100,300),true);
+      }
+    }
+    function pathTo(trace,fraction) {
+      const remaining=trace.total*clamp(fraction,0,1);
+      let left=remaining;
+      ctx.beginPath();
+      ctx.moveTo(trace.points[0][0],trace.points[0][1]);
+      let tip=trace.points[0];
+      for(let i=1;i<trace.points.length && left>0;i++) {
+        const a=trace.points[i-1],b=trace.points[i];
+        const dist=trace.segments[i-1];
+        const part=Math.min(1,left/dist);
+        tip=[a[0]+(b[0]-a[0])*part,a[1]+(b[1]-a[1])*part];
+        ctx.lineTo(tip[0],tip[1]);left-=dist;
+      }
+      return tip;
+    }
+    function paint(t) {
+      raf=0;
+      ctx.clearRect(0,0,w,h);
+      ctx.lineJoin='round';ctx.lineCap='round';
+      ctx.globalCompositeOperation='lighter';
+      for(let i=circuits.length-1;i>=0;i--) {
+        const trace=circuits[i];
+        const age=t-trace.born;
+        if(age<0)continue;
+        if(age>trace.duration){circuits.splice(i,1);continue;}
+        const progress=clamp(age/trace.grow,0,1);
+        const rising=clamp(age/230,0,1);
+        const fading=clamp((trace.duration-age)/1550,0,1);
+        const alpha=trace.intensity*rising*fading;
+        if(alpha<.005)continue;
+
+        // Three strokes on the same path: soft copper bloom, orange metal, warm bright core.
+        ctx.save();
+        pathTo(trace,progress);
+        ctx.lineWidth=7;
+        ctx.strokeStyle=`rgba(228,98,28,${alpha*.16})`;
+        ctx.shadowColor='rgba(255,113,35,.95)';ctx.shadowBlur=23;
+        ctx.stroke();
+
+        pathTo(trace,progress);
+        ctx.lineWidth=2.2;
+        ctx.strokeStyle=`rgba(255,143,54,${alpha*.85})`;
+        ctx.shadowColor='#ff812d';ctx.shadowBlur=12;
+        ctx.stroke();
+
+        const tip=pathTo(trace,progress);
+        ctx.lineWidth=.85;
+        ctx.strokeStyle=`rgba(255,223,160,${alpha*.9})`;
+        ctx.shadowColor='#ffbd68';ctx.shadowBlur=5;
+        ctx.stroke();
+
+        // Tiny luminous end pad, similar to a copper via/contact.
+        ctx.beginPath();ctx.arc(tip[0],tip[1],2.2,0,TAU);
+        ctx.fillStyle=`rgba(255,206,130,${alpha*.9})`;
+        ctx.shadowColor='#ffac49';ctx.shadowBlur=15;ctx.fill();
+        ctx.restore();
+      }
+      ctx.globalCompositeOperation='source-over';
+      if(circuits.length)raf=requestAnimationFrame(paint);
+    }
+    function start(){if(!raf)raf=requestAnimationFrame(paint)}
+    window.addEventListener('pointermove',ev=>{
+      if(ev.pointerType==='touch')return;
+      const now=performance.now(),x=ev.clientX,y=ev.clientY;
+      const moved=Math.hypot(x-previous.x,y-previous.y);
+      if(now-previous.t<192 || moved<88) return;
+      previous={x,y,t:now};spawn(x,y,now);start();
+    },{passive:true});
+    window.addEventListener('resize',()=>{resize();circuits.length=0;},{passive:true});
+    document.addEventListener('visibilitychange',()=>{
+      if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0;circuits.length=0;ctx.clearRect(0,0,w,h)}
+    });
+    resize();
+  })();
+  </script>
+</body>
+</html>
